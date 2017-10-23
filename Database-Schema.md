@@ -1,12 +1,18 @@
-Database SchemaTrellow Schema
-Users have boards
-Boards have lists 
-Boards have members  
-Lists have items
-Items have comments
-Items have descriptions
+# Database Schema
+## Trellow Schema
+##Users Table
+ column name | data | details
+|---|---|---|
 
-Users Table
+ID | integer | not null, primary key
+Username | string | not null | indexed
+Password digest | string | not null 
+Session Token | string | not null, indexed, unique
+created_at | datetime | not null
+update_at | datetime | not null
+
+
+
 
 ID 
 Username 
