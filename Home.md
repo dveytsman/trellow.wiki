@@ -4,7 +4,7 @@
 [Trellow Heroku](#) non functional.
 
 - [Component Hierarchy](https://github.com/Thrage1/trellow/wiki/Component-Hierarchy)
-- [Wireframes]()
+- [Wireframes](https://github.com/Thrage1/trellow/wiki/Wireframes)
 - [Component]()
 - [Sample state]()
 - [Routes]()
