@@ -5,7 +5,7 @@
 
 - [Component Hierarchy](https://github.com/Thrage1/trellow/wiki/Component-Hierarchy)
 - [Wireframes](https://github.com/Thrage1/trellow/wiki/Wireframes)
-- [Component]()
+- [Component](https://github.com/Thrage1/trellow/wiki/Component-Hierarchy)
 - [Sample state]()
 - [Routes]()
 - [Schema](https://github.com/Thrage1/trellow/wiki/Database-Schema)
