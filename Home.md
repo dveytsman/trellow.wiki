@@ -3,6 +3,7 @@
 ---
 [Trellow Heroku](#) non functional.
 
+- [MVP List](https://github.com/Thrage1/trellow/wiki/MVP-List)
 - [Component Hierarchy](https://github.com/Thrage1/trellow/wiki/Component-Hierarchy)
 - [Wireframes](https://github.com/Thrage1/trellow/wiki/Wireframes)
 - [Component](https://github.com/Thrage1/trellow/wiki/Component-Hierarchy)
