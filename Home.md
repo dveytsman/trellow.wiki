@@ -7,5 +7,11 @@
 - [Wireframes](https://github.com/Thrage1/trellow/wiki/Wireframes)
 - [Component](https://github.com/Thrage1/trellow/wiki/Component-Hierarchy)
 - [Sample state](https://github.com/Thrage1/trellow/wiki/Sample-State)
-- [Routes]()
+- [Routes](https://github.com/Thrage1/trellow/wiki/Routes)
 - [Schema](https://github.com/Thrage1/trellow/wiki/Database-Schema)
+
+---
+This is intended to be a duplicate of the fully functional interactive project management tool Trello!
+When it is fully implemented please enjoy!
+
+thanks
